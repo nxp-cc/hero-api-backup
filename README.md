@@ -57,7 +57,7 @@ Once deployed, test these endpoints in your browser or Termux:
 
 To bypass Cloudflare free-tier limits (100k requests/day per account), you can deploy multiple workers:
 1. Fork this public repository into a new GitHub account.
-2. Change `name = "hero-api-2"` in `wrangler.toml`.
+2. Change `name = "hero-api-{2/3/4 or anything else}"` in `wrangler.toml`.
 3. Deploy to a new Cloudflare account.
 4. Add the **KV Binding** (`HERO_KV`) and **Secret** (`REFRESH_TOKEN`) in that new account's Dashboard.
 5. Use a random selection function in your frontend to load balance between these APIs!
